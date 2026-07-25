@@ -48,7 +48,7 @@ Keep in mind that Sphinx comes with a built-in set of translations for many comm
 
     This binary `.mo` file is used at runtime by Sphinx/Jinja.
 
-Sphinx cames natively with a repertoire of translations. It's recomended to use translations already provided by Sphinx whenever possible. You can find Sphinx `pot` file in their GitHub repository.
+Sphinx cames natively with a repertoire of translations. It's recomended to use translations already provided by Sphinx whenever possible. You can find Sphinx `pot` file in its GitHub repository.
 
 
 

@@ -67,5 +67,8 @@
 	{% if theme_debug_layout %}
 	<div class="floating-tag">{{ corpo_template }}</div>
 	{% endif %}
+	{% if use_custom_websocket %}
+	<script>const wws = new WebSocket("ws://127.0.0.1:8000/websocket-reload");wws.onmessage = () => window.location.reload();</script>
+	{% endif %}
 </body>
 </html>

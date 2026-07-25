@@ -15,8 +15,16 @@
             <p>{% trans trimmed %}Please activate JavaScript to enable the search functionality.{% endtrans %}</p>
         </div>
     </noscript>
-    <p>{% trans trimmed %}Searching for multiple words only shows matches that contain all words.{% endtrans %}</p>
+    <div class="admonition note" hidden id="multiword">
+        <p>{{ _('Searching for multiple words only shows matches that contain\n    all words.') }}</p>
+    </div>
     <p><span id="search-progress"></span></p>
     <div id="search-results"></div>
 </div>
+<script>
+    const params = new URLSearchParams(window.location.search);
+    const term = params.get('q');
+    if (term && term.trim().split(/\s+/).length > 1)
+        document.querySelector('#multiword').removeAttribute('hidden');
+</script>
 {% endblock %}

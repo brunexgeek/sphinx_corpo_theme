@@ -4,6 +4,8 @@ A Sphinx theme with a modern corporate aesthetic, including templates for conven
 
 ![Theme screenshot](example/screenshot.webp)
 
+![Blog page screenshot](example/screenshot2.webp)
+
 > [!NOTE]
 > While this theme covers almost all essential functionality, it remains a work in progress and will continue to evolve.
 
